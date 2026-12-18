@@ -105,7 +105,7 @@ Link to the 3D mesh by Agisoft Metashape: <br>
 
 Here is the top down view of the 3D map with Cloud-to-Cloud Distance (C2C) between the point clouds produced by Agisoft Metashape and VGGT, where the absolute C2C distance is the scalar field being color-coded. The color scale, Blue - Green - Yellow - Red, indicates the relative value of the absolute C2C distances. The more Blue indicating smaller difference, meaning the underlying region is similar between the two point clouds, while the more Red indicating larger difference of the underlying region.  <br>
 <br>
-(North is up)  
+(North up)  
 ![Top Down Diff](images/VGGT_VS_Agisoft_Diff_V2.png "Top Down Diff") 
 <br>
 
