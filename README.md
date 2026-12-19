@@ -94,21 +94,31 @@ Top down view of 3D reconstruction by Agisoft Metashape:
 <br>
 
 Then the top down view of 3D reconstruction of the area being studied produced by VGGT. <br>
+<br>
 Top down view of 3D reconstruction by VGGT:  
 <br>
 (North up)  
 ![Top Down 3D VGGT](images/VGGT_Export_3D_BCITHealthSciBd_TopDown.png "Top Down 3D VGGT") 
 <br>
 
-Link to the 3D mesh by Agisoft Metashape: <br>
-(Working...)
-
+<br>
 Here is the top down view of the 3D map with Cloud-to-Cloud Distance (C2C) between the point clouds produced by Agisoft Metashape and VGGT, where the absolute C2C distance is the scalar field being color-coded. The color scale, Blue - Green - Yellow - Red, indicates the relative value of the absolute C2C distances. The more Blue indicating smaller difference, meaning the underlying region is similar between the two point clouds, while the more Red indicating larger difference of the underlying region.  <br>
 <br>
-(North up)  
+(North up)
+
 ![Top Down Diff](images/VGGT_VS_Agisoft_Diff_V2.png "Top Down Diff") 
 <br>
 
+<br>
+<strong>Link to the 3D models by Agisoft Metashape and VGGT: </strong> <br>
+
+(View here or download the .PLY files in results folder of this repo)
+
+<br>
+<br>
+Inferencing with VGGT:  
+
+![InferenceVGGT](images/InferenceVGGT_BCIT_HSc_mE.png "InferenceVGGT")  
 <br>
 Speaking of the time spent, with Agisoft Metashape, it took about 30 min to align the provided 134 images, then ~1.5hr to generate the DEM (Digital Elevation Model), and ~2hr to produce the 3D mesh/model. In total, the time spent for Agisoft Metashape to produce the 3D model would be about 4+ hrs. With VGGT, time spent was much reduced, where the data loading time (of all 134 images) was 39.6 sec, and the inferencing took about 12min 24 sec. Let's say about 15 min, or a quarter, in total for VGGT. 
 <br>
