@@ -112,7 +112,8 @@ Here is the top down view of the 3D map with Cloud-to-Cloud Distance (C2C) betwe
 <br>
 <strong>Link to the 3D models by Agisoft Metashape and VGGT: </strong> <br>
 
-(View here or download the .PLY files in results folder of this repo)
+(View link [here](https://hosting-3d-reconstruction.onrender.com) or download the .PLY files in results folder of this repo) <br>
+Link: https://hosting-3d-reconstruction.onrender.com  
 
 <br>
 <br>
